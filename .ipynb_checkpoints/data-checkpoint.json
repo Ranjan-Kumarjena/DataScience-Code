@@ -1,0 +1,17 @@
+{
+
+    "users":[
+           {"id" :1, "name": "Amit","friends":[2,3], "liked_pages" : [101]},
+           {"id" :2, "name": "priya","friends":[1,4], "liked_pages" : [102]},
+           {"id" :3, "name": "Rahul","friends":[1], "liked_pages" : [101,103]},
+           {"id" :4, "name": "sara","friends":[2], "liked_pages" : [104]}
+
+    ],
+    "pages":[
+        {"id":101,"name":"PythonDeveloper"},
+        {"id":102,"name":"DataScience Enthusiasts"},
+        {"id":103,"name":"Ai & ML Community"},
+        {"id":104,"name":"Web Dev HUb"}
+    ]
+}
+        
